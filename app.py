@@ -1,10 +1,4 @@
 
-
-
-
-
-
-
 from flask import Flask, request, redirect, send_from_directory, session
 from functools import wraps
 import os
@@ -101,30 +95,3 @@ def create_database():
             duty_time TEXT NOT NULL, duties TEXT NOT NULL
         )
         """,
-        """
-        CREATE TABLE IF NOT EXISTS meals (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            resident TEXT NOT NULL, breakfast TEXT NOT NULL,
-            lunch TEXT NOT NULL, dinner TEXT NOT NULL,
-            water TEXT NOT NULL, notes TEXT NOT NULL, date_time TEXT NOT NULL
-        )
-        """,
-        """
-        CREATE TABLE IF NOT EXISTS dailycare (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            resident TEXT NOT NULL, food TEXT NOT NULL,
-            water TEXT NOT NULL, activity TEXT NOT NULL,
-            condition TEXT NOT NULL, date_time TEXT NOT NULL
-        )
-        """,
-        """
-        CREATE TABLE IF NOT EXISTS appointments (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            resident TEXT NOT NULL, doctor TEXT NOT NULL,
-            hospital TEXT NOT NULL, date TEXT NOT NULL, time TEXT NOT NULL,
-            reason TEXT NOT NULL, status TEXT NOT NULL
-        )
-        """,
-        """
-        CREATE TABLE IF NOT EXISTS emergencies (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
